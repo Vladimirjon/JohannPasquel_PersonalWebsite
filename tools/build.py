@@ -285,7 +285,7 @@ def render_hero(base):
                                    "I work with databases, data profiling and modeling, and analysis with Power BI.")}</p>
           <div class="actions">
             <a class="button primary" href="#projects">{tr("Ver proyectos", "View projects")}</a>
-            <a class="button" href="{base}assets/Pasquel_Johann_CV.pdf" download>{tr("Descargar CV", "Download CV")}{ICON["down"]}</a>
+            <a class="button" href="{base}assets/{tr("Pasquel_Johann_CV.pdf", "Pasquel_Johann_CV_EN.pdf")}" download>{tr("Descargar CV", "Download CV")}{ICON["down"]}</a>
           </div>
         </div>
         <aside class="ledger" aria-labelledby="ledger-title">
@@ -548,7 +548,7 @@ def render_contact(base):
           <ul class="tiles stagger">{tiles}</ul>
           <div class="actions">
             <button class="button primary" type="button" id="copy-email" data-copied="{tr("Correo copiado", "Email copied")}" data-failed="{tr("No se pudo copiar. Selecciona el correo manualmente.", "Could not copy. Select the email manually.")}">{tr("Copiar correo", "Copy email")}{ICON["copy"]}</button>
-            <a class="button" href="{base}assets/Pasquel_Johann_CV.pdf" download>{tr("Descargar CV", "Download CV")}{ICON["down"]}</a>
+            <a class="button" href="{base}assets/{tr("Pasquel_Johann_CV.pdf", "Pasquel_Johann_CV_EN.pdf")}" download>{tr("Descargar CV", "Download CV")}{ICON["down"]}</a>
           </div>
           <p class="toast" id="toast" role="status" aria-live="polite"></p>
         </div>
@@ -629,7 +629,7 @@ def render_page(lang):
           <a href="{es_href}" hreflang="es" lang="es"{es_attr}>ES</a>
           <a href="{en_href}" hreflang="en" lang="en"{en_attr}>EN</a>
         </div>
-        <a class="button small" href="{base}assets/Pasquel_Johann_CV.pdf" download>{tr("Descargar CV", "Download CV")}</a>
+        <a class="button small" href="{base}assets/{tr("Pasquel_Johann_CV.pdf", "Pasquel_Johann_CV_EN.pdf")}" download>{tr("Descargar CV", "Download CV")}</a>
       </div>
     </div>
   </header>
