@@ -366,10 +366,9 @@
     var user = root.dataset.user;
     var t = JSON.parse(root.dataset.i18n);
     var api = 'https://api.github.com/users/' + user;
-    var CACHE = 'gh-live:' + user;
+    var CACHE = 'gh-live:v2:' + user + ':' + t.locale;
     var TTL = 30 * 60 * 1000;
     var list = root.querySelector('.gh-repos');
-    var errorBox = root.querySelector('.gh-error');
     var heat = root.querySelector('.heat');
 
     function readCache() {
@@ -530,9 +529,8 @@
     }
 
     function fail() {
-      list.hidden = true;
-      errorBox.hidden = false;
-      root.setAttribute('aria-busy', 'false');
+      root.closest('section').hidden = true;
+      document.querySelector('nav a[href="#github"]').hidden = true;
     }
 
     var cached = readCache();
@@ -541,7 +539,7 @@
     Promise.all([
       getJson(api),
       getJson(api + '/repos?per_page=100&sort=pushed'),
-      getJson(api + '/events/public?per_page=100').catch(function () { return []; })
+      getJson(api + '/events/public?per_page=100')
     ]).then(function (res) {
       var data = summarize(res[0], res[1], res[2]);
       writeCache(data);

@@ -43,8 +43,8 @@ Todo con [anime.js](https://animejs.com) 3.2.2 (`assets/js/anime.min.js`, local)
 
 ## Datos en vivo
 
-La sección GitHub consulta la API pública (`api.github.com`, sin clave) al abrir la página y guarda el resultado 30 minutos en `sessionStorage`. Los repositorios mostrados se eligen en `render_github()` de `tools/build.py`. Si la API falla, se muestra un estado de error con enlace al perfil.
+La sección GitHub consulta la API pública (`api.github.com`, sin clave) al acercarse a la vista y guarda el resultado 30 minutos en `sessionStorage`. Los repositorios mostrados se eligen en `render_github()` de `tools/build.py`. Si una consulta falla, se ocultan la sección y su enlace en el menú.
 
 ## Contenido
 
-El contenido y sus traducciones viven en `tools/build.py`. Los estados de los proyectos son reales (por ejemplo, "En desarrollo" con la ingesta marcada como pendiente) y no se inflan cifras.
+El contenido y sus traducciones viven en `tools/build.py`. El Data Warehouse figura como proyecto universitario en curso, con el ETL a PostgreSQL pendiente.
