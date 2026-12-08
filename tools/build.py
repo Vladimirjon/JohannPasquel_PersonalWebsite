@@ -92,18 +92,18 @@ def built():
         ("file",
          tr("Informes que se generan solos", "Reports that generate themselves"),
          tr("Una captura estructurada produce el informe PDF, la hoja Excel y el correo de entrega. Funciona sin conexión y deja una auditoría de solo anexado.",
-            "One structured capture produces the PDF report, the Excel sheet and the delivery email. It works offline and leaves an append-only audit trail."),
+            "One structured capture produces the PDF report, the Excel sheet and the delivery email. The app works offline and records corrections as new entries."),
          "Abimatik Medical Instruments · React, PHP, MySQL"),
         ("server",
          tr("Entorno de datos otra vez operativo", "A data environment, operational again"),
          tr("Recuperé y validé el entorno institucional de procesamiento y reportes sobre AlmaLinux, integrando Apache, Python, ODBC y SQL Server.",
             "Recovered and validated the institutional processing and reporting environment on AlmaLinux, integrating Apache, Python, ODBC and SQL Server."),
          "ARCONEL · AlmaLinux, SQL Server"),
-        ("eye",
-         tr("Visión por computadora", "Computer vision"),
-         tr("Un modelo YOLOv8 reconstruye tableros y jugadas de Amazons a partir de fotos. Obtuvo 99,50 % de mAP50 en la evaluación del proyecto.",
-            "A YOLOv8 model reconstructs Amazons boards and moves from photos. It reached 99.50% mAP50 on the project evaluation."),
-         tr("Investigación aplicada · 2025", "Applied research · 2025")),
+        ("database",
+         tr("Análisis de contratación pública", "Public procurement analysis"),
+         tr("El equipo perfiló 1 007 920 procesos y modeló los datos en un esquema en estrella para analizarlos en Power BI.",
+            "The team profiled 1,007,920 procurement processes and modeled the data in a star schema for analysis in Power BI."),
+         "Power Query · Power BI"),
     ]
 
 
@@ -111,16 +111,16 @@ def experience():
     return [
         dict(
             org=tr("Conservatorio Nacional de Música", "National Conservatory of Music"),
-            role=tr("Desarrollador full-stack · Sistema de gestión académica",
-                    "Full-stack developer · Academic management system"),
-            period=tr("ago. – oct. 2026", "Aug – Oct 2026"),
+            role=tr("Desarrollador de software · Sistema de gestión académica",
+                    "Software developer · Academic management system"),
+            period=tr("ago. a oct. de 2026", "Aug to Oct 2026"),
             lead=tr("Un único modelo académico donde antes había cinco tablas de calificaciones.",
                     "A single academic model where there used to be five grade tables."),
             points=[
-                tr("Participé en la migración y evolución de la plataforma en cuatro repositorios de frontend y backend: sistema anterior (Angular, Express/Sequelize) y nuevo (Next.js, NestJS/TypeORM).",
-                   "Worked on the migration and evolution of the platform across four frontend and backend repositories: the legacy system (Angular, Express/Sequelize) and the new one (Next.js, NestJS/TypeORM)."),
-                tr("Unifiqué cinco tablas de calificaciones en un modelo académico único y desarrollé servicios REST para consulta, cálculo y registro de notas (MySQL).",
-                   "Unified five grade tables into a single academic model and built REST services to query, calculate and record grades (MySQL)."),
+                tr("Participé en la migración de Express y Sequelize a NestJS y TypeORM, y de React con Vite a Next.js.",
+                   "Contributed to the migration from Express and Sequelize to NestJS and TypeORM, and from React with Vite to Next.js."),
+                tr("Unifiqué cinco tablas de calificaciones en un solo modelo de MySQL. Desarrollé servicios REST de consulta, cálculo y registro de notas, y cubrí con pruebas el cálculo para dos regímenes académicos.",
+                   "Unified five grade tables into a single MySQL model. Built REST services to query, calculate and record grades, and tested grade calculation for two academic regimes."),
                 tr("Implementé módulos de estudiantes, representantes y matrículas, reportes y el portal del representante, con validaciones, control de acceso JWT e interfaces en Next.js.",
                    "Implemented modules for students, guardians and enrollment, reports and the guardian portal, with validation, JWT access control and Next.js interfaces."),
             ],
@@ -128,18 +128,18 @@ def experience():
         ),
         dict(
             org="Abimatik Medical Instruments",
-            role=tr("Desarrollador de software · Sistema de informes técnicos",
-                    "Software developer · Technical reporting system"),
-            period=tr("ago. – sep. 2026", "Aug – Sep 2026"),
-            lead=tr("De la captura estructurada al informe entregado, sin volver a digitar.",
-                    "From structured capture to delivered report, with no re-typing."),
+            role=tr("Ingeniero de software · Sistema de informes técnicos",
+                    "Software engineer · Technical reporting system"),
+            period=tr("ago. a dic. de 2026", "Aug to Dec 2026"),
+            lead=tr("Aplicación web sin conexión para registrar datos y generar informes técnicos.",
+                    "Offline web app for recording data and generating technical reports."),
             points=[
-                tr("Desarrollé una aplicación que convierte una captura estructurada en informes PDF, hojas Excel y correos de entrega (React, TypeScript, PHP 8.3, MySQL).",
-                   "Built an application that turns structured input into PDF reports, Excel sheets and delivery emails (React, TypeScript, PHP 8.3, MySQL)."),
-                tr("Implementé captura sin conexión, sincronización, correcciones versionadas y registros de auditoría de solo anexado (IndexedDB).",
-                   "Implemented offline capture, synchronization, versioned corrections and append-only audit records (IndexedDB)."),
-                tr("Automaticé la entrega y las pruebas con cuatro flujos de GitHub Actions.",
-                   "Automated delivery and testing with four GitHub Actions workflows."),
+                tr("Desarrollé la aplicación con React, TypeScript, PHP 8.3 y MySQL. Genera informes PDF, hojas Excel y correos de entrega.",
+                   "Built the app with React, TypeScript, PHP 8.3 and MySQL. It generates PDF reports, Excel sheets and delivery emails."),
+                tr("Implementé el cierre en dos fases, la sincronización con IndexedDB y las correcciones de solo anexado.",
+                   "Implemented a closure process in two phases, synchronization with IndexedDB and corrections recorded as new entries."),
+                tr("Implementé passkeys, un generador XLSX en PHP puro y más de 40 endpoints. Automaticé la entrega y las pruebas con 4 flujos de GitHub Actions.",
+                   "Implemented passkeys, an XLSX generator in pure PHP and more than 40 endpoints. Automated delivery and testing with 4 GitHub Actions workflows."),
             ],
             stack=["React", "TypeScript", "PHP 8.3", "MySQL", "IndexedDB", "GitHub Actions"],
         ),
@@ -148,7 +148,7 @@ def experience():
                    "Electricity Regulation and Control Agency (ARCONEL)"),
             role=tr("Practicante de Tecnologías de la Información · Dirección de TIC",
                     "Information Technology intern · ICT Directorate"),
-            period=tr("jun. – ago. 2026", "Jun – Aug 2026"),
+            period=tr("jun. a ago. de 2026", "Jun to Aug 2026"),
             lead=tr("Un entorno de datos institucional de nuevo operativo y validado.",
                     "An institutional data environment, operational and validated again."),
             points=[
@@ -168,57 +168,58 @@ def projects():
         dict(
             kind="featured",
             icon="database",
-            status=tr("En desarrollo", "In development"),
+            status=tr("Proyecto universitario en curso", "University project in progress"),
             state="open",
-            title=tr("Monitor de calidad de datos de contratación pública",
-                     "Public procurement data quality monitor"),
-            text=tr("Base para conservar y evaluar los datos de contratación pública de Ecuador. Cada fuente se consulta por HTTP, se guarda como evidencia inmutable con huella SHA-256 y se persiste en PostgreSQL, con migraciones versionadas y pruebas automatizadas.",
-                    "A foundation for preserving and assessing Ecuadorian public procurement data. Each source is fetched over HTTP, stored as immutable evidence with a SHA-256 fingerprint and persisted in PostgreSQL, with versioned migrations and automated tests."),
+            title=tr("Data Warehouse de contratación pública",
+                     "Public Procurement Data Warehouse"),
+            text=tr("Proyecto en equipo. Perfilamos 1 007 920 procesos de contratación pública de Ecuador y construimos un esquema en estrella en Power Query y Power BI.",
+                    "Team project. We profiled 1,007,920 Ecuadorian public procurement processes and built a star schema in Power Query and Power BI."),
             pipeline=[
-                (tr("Fuente HTTP", "HTTP source"), "done"),
-                (tr("Evidencia SHA-256", "SHA-256 evidence"), "done"),
-                ("PostgreSQL", "done"),
-                (tr("Ingesta integral", "End-to-end ingestion"), "pending"),
+                (tr("Perfilado de datos", "Data profiling"), "done"),
+                (tr("Esquema en estrella", "Star schema"), "done"),
+                ("Power BI", "done"),
+                (tr("ETL a PostgreSQL", "ETL to PostgreSQL"), "pending"),
             ],
-            note=tr("La ingesta integral es el siguiente paso.", "End-to-end ingestion is the next step."),
-            stack=["Python", "PostgreSQL", "SHA-256", "pytest"],
-            link=("https://github.com/Vladimirjon/ec-public-procurement-quality-monitor", repo),
-        ),
-        dict(
-            kind="plain",
-            icon="network",
-            status=tr("Implementado y validado", "Implemented and validated"),
-            state="done",
-            title=tr("Identidad distribuida y alta disponibilidad",
-                     "Distributed identity and high availability"),
-            text=tr("Arquitectura de identidad sobre tres máquinas virtuales Linux: OpenLDAP replicado, Kerberos para la autenticación, PKI/TLS y balanceo con HAProxy y Keepalived. Validé escenarios de conmutación por fallo.",
-                    "Identity architecture across three Linux virtual machines: replicated OpenLDAP, Kerberos authentication, PKI/TLS and load balancing with HAProxy and Keepalived. Validated failover scenarios."),
-            stack=["Linux", "OpenLDAP", "Kerberos", "HAProxy", "Keepalived"],
-            link=("https://github.com/Vladimirjon/PasquelJ-MiniIdM", repo),
+            note=tr("El ETL a PostgreSQL está pendiente.", "ETL to PostgreSQL is pending."),
+            stack=["Power Query", "Power BI", "PostgreSQL"],
+            links=[("https://github.com/Vladimirjon/ec-gov-procurement-dw", repo)],
         ),
         dict(
             kind="metric",
-            icon="eye",
-            status=tr("Investigación aplicada · 2025", "Applied research · 2025"),
+            icon="code",
+            status=tr("Liderazgo técnico", "Technical lead"),
             state="done",
-            title=tr("Visión por computadora para el juego Amazons",
-                     "Computer vision for the game of Amazons"),
-            text=tr("Pipeline que reconstruye partidas físicas de Amazons a partir de imágenes: detección de objetos con YOLOv8 y OpenCV, combinada con las reglas del juego. Trabajo en equipo.",
-                    "Pipeline that reconstructs physical Amazons games from images: object detection with YOLOv8 and OpenCV, combined with the rules of the game. Team project."),
-            metric=(tr("99,50 %", "99.50%"), tr("mAP50 en la evaluación del proyecto", "mAP50 on the project evaluation")),
-            stack=["Python", "YOLOv8", "OpenCV"],
-            link=("https://github.com/Vladimirjon/Captura_automatica_de_posiciones_con_AI_Vision", repo),
+            title=tr("FiQA · Recuperación de información", "FiQA · Information Retrieval"),
+            text=tr("Lideré el desarrollo de un sistema que compara TF-IDF, BM25 y búsqueda densa sobre 57 638 documentos.",
+                    "Led development of a system comparing TF-IDF, BM25 and dense retrieval across 57,638 documents."),
+            metric=(0.312, tr("MAP@1000 frente a 0,206", "MAP@1000 compared with 0.206")),
+            stack=["TF-IDF", "BM25", tr("Búsqueda densa", "Dense retrieval")],
+            links=[
+                ("https://github.com/Vladimirjon/fiqa-information-retrieval", repo),
+                ("https://jab-retrieval-information-system.streamlit.app/", "Demo"),
+            ],
         ),
         dict(
             kind="plain",
-            icon="terminal",
-            status=tr("Proyecto de sistemas", "Systems project"),
+            icon="award",
+            status="Best Use of Science",
             state="done",
-            title="PasquelJ-MiniHTTPd",
-            text=tr("Servidor HTTP en C de un solo proceso. Usa E/S TCP no bloqueante y multiplexación de eventos para atender varias conexiones a la vez sin un hilo por cada una.",
-                    "Single-process HTTP server in C. It uses non-blocking TCP I/O and event multiplexing to serve several connections at once without a thread per connection."),
-            stack=["C", tr("TCP no bloqueante", "Non-blocking TCP"), tr("Multiplexación de eventos", "Event multiplexing")],
-            link=("https://github.com/Vladimirjon/PasquelJ-MiniHTTPd", repo),
+            title="COPERNIX",
+            text=tr("En NASA Space Apps 2026, en Sangolquí, contribuí a los esquemas de observaciones, al paquete de validación y al pitch del equipo.",
+                    "At NASA Space Apps 2026 in Sangolquí, I contributed to the observation schemas, the validation package and the team pitch."),
+            stack=["NASA Space Apps", "SPHEREx"],
+            links=[("https://github.com/Vladimirjon/NASA_PlanetX_SPHEREX", repo)],
+        ),
+        dict(
+            kind="plain",
+            icon="branch",
+            status="Hackathon n8n",
+            state="done",
+            title="Pórtika",
+            text=tr("Definí contratos y el esquema de datos en Supabase, y trabajé en los flujos de n8n con el equipo del hackathon.",
+                    "Defined contracts and the Supabase data schema, and worked on n8n workflows with the hackathon team."),
+            stack=["n8n", "Supabase"],
+            links=[("https://github.com/Vladimirjon/edutech26-t3-fabatech", repo)],
         ),
     ]
 
@@ -230,7 +231,7 @@ def principles():
             "Original data is stored with SHA-256 before it is interpreted.")),
         ("branch", tr("Corregir sin borrar", "Correct without erasing"),
          tr("Correcciones versionadas y auditoría de solo anexado.",
-            "Versioned corrections and append-only audit records.")),
+            "Versioned corrections and audit records kept as new entries.")),
         ("check", tr("Probar y automatizar", "Test and automate"),
          tr("Pruebas automatizadas y flujos de entrega en GitHub Actions.",
             "Automated tests and delivery pipelines on GitHub Actions.")),
@@ -278,19 +279,19 @@ def render_hero(base):
       <div class="dotgrid" data-dotgrid aria-hidden="true"></div>
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="status-pill"><span class="dot pulse" aria-hidden="true"></span>{tr("Abierto a nuevas oportunidades · Datos y backend", "Open to new opportunities · Data and backend")}</p>
-          <h1 id="hero-title">{tr('Sistemas de datos que se pueden <mark>auditar</mark>.', 'Data systems you can <mark>audit</mark>.')}</h1>
-          <p class="hero-lead">{tr("Backend, bases de datos y automatización con integridad y trazabilidad: evidencia conservada, correcciones versionadas y pruebas automatizadas.",
-                                   "Backend, databases and automation built for integrity and traceability: preserved evidence, versioned corrections and automated tests.")}</p>
+          <p class="status-pill"><span class="dot pulse" aria-hidden="true"></span>{tr("Abierto a nuevas oportunidades", "Open to new opportunities")}</p>
+          <h1 id="hero-title">{tr('Ingeniería de datos e <mark>inteligencia de negocios</mark>', 'Data Engineering and <mark>Business Intelligence</mark>')}</h1>
+          <p class="hero-lead">{tr("Trabajo con bases de datos, perfilado y modelado de datos, y análisis con Power BI.",
+                                   "I work with databases, data profiling and modeling, and analysis with Power BI.")}</p>
           <div class="actions">
             <a class="button primary" href="#projects">{tr("Ver proyectos", "View projects")}</a>
-            <a class="button" href="{base}assets/Pasquel_Johann_CV.pdf" download>{tr("Descargar CV", "Download CV")}{ICON["down"]}</a>
+            <a class="button" href="{base}assets/{tr("Pasquel_Johann_CV.pdf", "Pasquel_Johann_CV_EN.pdf")}" download>{tr("Descargar CV", "Download CV")}{ICON["down"]}</a>
           </div>
         </div>
         <aside class="ledger" aria-labelledby="ledger-title">
           <header class="ledger-head">
             <h2 id="ledger-title">{tr("Lo que he construido", "What I've built")}</h2>
-            <span class="meta">2025 – 2026</span>
+            <span class="meta">2025 {tr("a", "to")} 2026</span>
           </header>
           <ul>{rows}</ul>
         </aside>
@@ -365,17 +366,23 @@ def render_project(p):
         extra = f'<ol class="pipeline" aria-label="{tr("Flujo del proyecto", "Project flow")}">{steps}</ol><p class="note">{e(p["note"])}</p>'
     elif p["kind"] == "metric":
         value, label = p["metric"]
-        extra = f'<p class="metric"><span class="metric-value" data-count="99.5" data-decimals="2" data-sep="{tr(",", ".")}" data-suffix="{tr(" %", "%")}">{e(value)}</span><span class="metric-label">{e(label)}</span></p>'
-    url, label = p["link"]
+        sep = tr(",", ".")
+        display = f"{value:.3f}".replace(".", sep)
+        extra = f'<p class="metric"><span class="metric-value" data-count="{value}" data-decimals="3" data-sep="{sep}">{display}</span><span class="metric-label">{e(label)}</span></p>'
+    links = " ".join(
+        f'<a class="link" href="{url}" target="_blank" rel="noopener">{e(label)}{ICON["arrow"]}{new_tab()}</a>'
+        for url, label in p["links"]
+    )
+    if extra:
+        extra = f"\n          {extra}"
     return f"""
         <article class="project s is-{p["kind"]}">
           {status}
           <h3>{e(p["title"])}</h3>
-          <p class="project-text">{e(p["text"])}</p>
-          {extra}
+          <p class="project-text">{e(p["text"])}</p>{extra}
           <div class="project-foot">
             {chips(p["stack"])}
-            <a class="link" href="{url}" target="_blank" rel="noopener">{e(label)}{ICON["arrow"]}{new_tab()}</a>
+            {links}
           </div>
         </article>"""
 
@@ -407,7 +414,6 @@ def render_github():
         "commits": tr("commits públicos en 90 días", "public commits in 90 days"),
         "updated": tr("Actualizado", "Updated"),
         "noDesc": tr("Sin descripción", "No description"),
-        "error": tr("No se pudo cargar la actividad en vivo. Puedes verla directamente en GitHub.", "Live activity could not be loaded. You can see it directly on GitHub."),
         "empty": tr("Sin actividad pública en los últimos 90 días.", "No public activity in the last 90 days."),
         "commit": tr("commit", "commit"),
         "commitsWord": tr("commits", "commits"),
@@ -422,10 +428,10 @@ def render_github():
         "y": tr("años", "y"),
     }
     featured = {
-        "ec-public-procurement-quality-monitor": tr("Preservación y evaluación de datos de contratación pública de Ecuador.", "Preservation and assessment of Ecuadorian public procurement data."),
-        "PasquelJ-MiniIdM": tr("Identidad distribuida: LDAP replicado, Kerberos y HAProxy en tres máquinas virtuales Linux.", "Distributed identity: replicated LDAP, Kerberos and HAProxy on three Linux virtual machines."),
-        "Captura_automatica_de_posiciones_con_AI_Vision": tr("Reconstrucción de partidas de Amazons a partir de imágenes con YOLOv8 y OpenCV.", "Reconstruction of Amazons games from images with YOLOv8 and OpenCV."),
-        "PasquelJ-MiniHTTPd": tr("Servidor HTTP de un solo proceso con E/S TCP no bloqueante.", "Single-process HTTP server with non-blocking TCP I/O."),
+        "ec-gov-procurement-dw": tr("Esquema en estrella para analizar la contratación pública de Ecuador.", "Star schema for analyzing Ecuadorian public procurement."),
+        "fiqa-information-retrieval": tr("Comparación de TF-IDF, BM25 y búsqueda densa en FiQA.", "Comparison of TF-IDF, BM25 and dense retrieval on FiQA."),
+        "NASA_PlanetX_SPHEREX": tr("COPERNIX, proyecto de NASA Space Apps 2026.", "COPERNIX, a NASA Space Apps 2026 project."),
+        "edutech26-t3-fabatech": tr("Pórtika, proyecto del hackathon n8n.", "Pórtika, an n8n hackathon project."),
         "JohannPasquel_PersonalWebsite": tr("Este portafolio: sitio estático bilingüe, con contenido y plantillas en Python.", "This portfolio: a bilingual static site with content and templates in Python."),
     }
     i18n["featured"] = featured
@@ -440,9 +446,9 @@ def render_github():
         <div class="gh stagger" id="gh" data-user="{GITHUB_USER}" data-i18n="{e(json.dumps(i18n, ensure_ascii=False))}" aria-busy="true">
           <div class="gh-side s">
             <ul class="gh-stats">
-              <li><b data-stat="repos">–</b><span>{i18n["repos"]}</span></li>
-              <li><b data-stat="followers">–</b><span>{i18n["followers"]}</span></li>
-              <li><b data-stat="commits">–</b><span>{i18n["commits"]}</span></li>
+              <li><b data-stat="repos"></b><span>{i18n["repos"]}</span></li>
+              <li><b data-stat="followers"></b><span>{i18n["followers"]}</span></li>
+              <li><b data-stat="commits"></b><span>{i18n["commits"]}</span></li>
             </ul>
             <div class="gh-heat">
               <div class="heat" role="img" aria-label="{tr("Mapa de calor de commits públicos de los últimos 90 días", "Heatmap of public commits over the last 90 days")}"></div>
@@ -451,7 +457,6 @@ def render_github():
           </div>
           <div class="gh-main s">
             <ul class="gh-repos">{skeleton}</ul>
-            <p class="gh-error" hidden>{i18n["error"]} <a class="link" href="{GITHUB}" target="_blank" rel="noopener">GitHub{ICON["arrow"]}{new_tab()}</a></p>
           </div>
         </div>
       </div>
@@ -479,7 +484,7 @@ def render_education():
         <div class="edu stagger">
           <div class="edu-row s">
             {icon_box("cap")}
-            <p class="edu-when">2022 – {tr("actualidad", "present")}</p>
+            <p class="edu-when">{tr("Desde 2022", "Since 2022")}</p>
             <div>
               <h3>Escuela Politécnica Nacional (EPN)</h3>
               <p>{tr("Ingeniería en Ciencias de la Computación, en curso", "B.Eng. in Computer Science, in progress")}</p>
@@ -489,8 +494,24 @@ def render_education():
             {icon_box("trophy")}
             <p class="edu-when">{tr("Reconocimiento", "Recognition")}</p>
             <div>
+              <h3>IEEEXtreme 20.0</h3>
+              <p>{tr("9.º lugar en Ecuador (2026).", "9th place in Ecuador (2026).")}</p>
+            </div>
+          </div>
+          <div class="edu-row s">
+            {icon_box("trophy")}
+            <p class="edu-when">{tr("Reconocimiento", "Recognition")}</p>
+            <div>
               <h3>IEEEXtreme 19.0</h3>
-              <p>{tr("Tercer lugar en Ecuador, equipo Kiubit.", "Third place in Ecuador, team Kiubit.")}</p>
+              <p>{tr("3.º lugar en Ecuador (2025), equipo Kiubit.", "3rd place in Ecuador (2025), team Kiubit.")}</p>
+            </div>
+          </div>
+          <div class="edu-row s">
+            {icon_box("trophy")}
+            <p class="edu-when">{tr("Reconocimiento", "Recognition")}</p>
+            <div>
+              <h3>NASA Space Apps 2026</h3>
+              <p>Best Use of Science · Sangolquí</p>
             </div>
           </div>
           <div class="edu-row s">
@@ -523,11 +544,11 @@ def render_contact(base):
           {RINGS.format(extra=" rings-dark")}
           <div class="dotgrid dotgrid-dark" data-dotgrid aria-hidden="true"></div>
           <h2 id="contact-title">{tr("Conversemos sobre tu próximo sistema de datos.", "Let's talk about your next data system.")}</h2>
-          <p class="contact-lead">{tr("Ingeniería de datos, backend y automatización. Quito, Ecuador.", "Data engineering, backend and automation. Quito, Ecuador.")}</p>
+          <p class="contact-lead">{tr("Ingeniería de datos e inteligencia de negocios. Quito, Ecuador.", "Data Engineering and Business Intelligence. Quito, Ecuador.")}</p>
           <ul class="tiles stagger">{tiles}</ul>
           <div class="actions">
             <button class="button primary" type="button" id="copy-email" data-copied="{tr("Correo copiado", "Email copied")}" data-failed="{tr("No se pudo copiar. Selecciona el correo manualmente.", "Could not copy. Select the email manually.")}">{tr("Copiar correo", "Copy email")}{ICON["copy"]}</button>
-            <a class="button" href="{base}assets/Pasquel_Johann_CV.pdf" download>{tr("Descargar CV", "Download CV")}{ICON["down"]}</a>
+            <a class="button" href="{base}assets/{tr("Pasquel_Johann_CV.pdf", "Pasquel_Johann_CV_EN.pdf")}" download>{tr("Descargar CV", "Download CV")}{ICON["down"]}</a>
           </div>
           <p class="toast" id="toast" role="status" aria-live="polite"></p>
         </div>
@@ -540,17 +561,17 @@ def render_page(lang):
     LANG = lang
     base = "" if lang == "es" else "../"
     url = SITE if lang == "es" else SITE + "en/"
-    title = tr("Johann Pasquel · Desarrollador de software y soluciones de datos",
-               "Johann Pasquel · Software and data solutions developer")
+    focus = tr("Ingeniería de datos e inteligencia de negocios", "Data Engineering and Business Intelligence")
+    title = f"Johann Pasquel · {focus}"
     description = tr(
-        "Johann Pasquel, Quito. Desarrollo backend, ingeniería de datos y automatización: sistemas con integridad y trazabilidad, de la base de datos al informe entregado.",
-        "Johann Pasquel, Quito. Backend development, data engineering and automation: systems built with integrity and traceability, from the database to the delivered report.",
+        "Portafolio de Johann Pasquel, Quito. Ingeniería de datos e inteligencia de negocios (BI). Proyectos de perfilado, modelado dimensional y análisis con Power BI.",
+        "Portfolio of Johann Pasquel, Quito. Data Engineering and Business Intelligence (BI). Projects in data profiling, dimensional modeling and analysis with Power BI.",
     )
     person = {
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Johann Pasquel",
-        "jobTitle": tr("Desarrollador de software y soluciones de datos", "Software and data solutions developer"),
+        "jobTitle": focus,
         "url": url,
         "email": f"mailto:{EMAIL}",
         "telephone": PHONE_TEL,
@@ -608,7 +629,7 @@ def render_page(lang):
           <a href="{es_href}" hreflang="es" lang="es"{es_attr}>ES</a>
           <a href="{en_href}" hreflang="en" lang="en"{en_attr}>EN</a>
         </div>
-        <a class="button small" href="{base}assets/Pasquel_Johann_CV.pdf" download>{tr("Descargar CV", "Download CV")}</a>
+        <a class="button small" href="{base}assets/{tr("Pasquel_Johann_CV.pdf", "Pasquel_Johann_CV_EN.pdf")}" download>{tr("Descargar CV", "Download CV")}</a>
       </div>
     </div>
   </header>
